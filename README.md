@@ -5,7 +5,6 @@
 An interactive CAPTCHA system built with Python and Tkinter, requiring users to select the correct images to unlock a folder.
 
 ## 📝 Features
-- 🔒 **Folder Locking & Unlocking**: Securely locks a folder and unlocks it when the correct images are selected. (IN PROGRESS)
 - 🖼️ **Image-Based CAPTCHA**: Users must correctly identify images from a 3x3 grid.
 - 🎨 **Visual Selection Feedback**: Selected images are highlighted with a red border.
 - 🎲 **Randomized Image Selection**: Ensures a unique challenge every time.
